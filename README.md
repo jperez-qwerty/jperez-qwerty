@@ -21,6 +21,6 @@ Aquí tienes algunos badges de lo que estamos viendo en clase:
 ---
 
 ### 📫 Contacto
-- 📧 [Email](jperez40@alu.ucam.edu)
+- 📧 [Email](mailto:jperez40@alu.ucam.edu)
 
 > "El código es como el humor: cuando tienes que explicarlo, es malo."
